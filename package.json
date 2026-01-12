@@ -1,0 +1,23 @@
+{
+  "name": "omaa-back-to-work",
+  "version": "1.0.0",
+  "description": "Back to Previous Work - Career guidance for moms returning to their careers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "career",
+    "mom",
+    "return-to-work",
+    "guidance"
+  ],
+  "author": "OMAA LLC",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "stripe": "^14.10.0"
+  }
+}

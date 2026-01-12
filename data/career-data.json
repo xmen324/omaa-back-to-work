@@ -1,0 +1,579 @@
+{
+  "industries": {
+    "technology": {
+      "name": "Technology",
+      "icon": "laptop",
+      "domains": {
+        "product": {
+          "name": "Product",
+          "roles": {
+            "product_manager": {
+              "name": "Product Manager",
+              "sections": {
+                "overview": {
+                  "intro": "Welcome back to Product Management! The field has evolved significantly, with greater emphasis on data-driven decisions and agile methodologies.",
+                  "sections": [
+                    {"title": "What's Changed", "items": ["AI/ML integration in product decisions", "Remote-first product teams", "Increased focus on customer success metrics", "Product-led growth strategies"]},
+                    {"title": "Your Advantage", "content": "Your career break has given you fresh perspective and life experience that translates to better user empathy and stakeholder management."}
+                  ]
+                },
+                "skillsRefresh": {
+                  "intro": "Key skills to refresh for returning to Product Management:",
+                  "sections": [
+                    {"title": "Tools to Learn", "items": ["Figma for design collaboration", "Amplitude/Mixpanel for analytics", "Linear/Jira for project management", "Notion for documentation"]},
+                    {"title": "Concepts to Review", "items": ["OKRs and product metrics", "A/B testing frameworks", "User research methods", "Agile/Scrum ceremonies"]}
+                  ]
+                },
+                "flexibleOptions": {
+                  "intro": "Product Management offers excellent flexibility for returning moms:",
+                  "sections": [
+                    {"title": "Remote Opportunities", "items": ["Most tech companies now offer fully remote PM roles", "Contract/consulting PM work is growing", "Fractional PM roles for startups"]},
+                    {"title": "Part-Time Options", "items": ["Product consulting (20-30 hrs/week)", "Startup advisory roles", "Product mentorship programs"]}
+                  ]
+                },
+                "resumeGap": {
+                  "intro": "How to address your career gap confidently:",
+                  "sections": [
+                    {"title": "Framing Your Break", "items": ["Focus on transferable skills gained", "Highlight any volunteer or side projects", "Emphasize fresh perspective"]},
+                    {"title": "Resume Tips", "items": ["Use a functional or hybrid resume format", "Lead with skills section", "Include any certifications or courses completed"]}
+                  ]
+                },
+                "networking": {
+                  "intro": "Rebuild your professional network strategically:",
+                  "sections": [
+                    {"title": "Communities to Join", "items": ["Product School Slack community", "Women in Product", "Mind the Product", "Local product meetups"]},
+                    {"title": "LinkedIn Strategy", "items": ["Update your headline with 'Product Manager'", "Share product insights weekly", "Engage with industry thought leaders"]}
+                  ]
+                },
+                "interview": {
+                  "intro": "Prepare for PM interviews with these strategies:",
+                  "sections": [
+                    {"title": "Common Questions", "items": ["Tell me about a product you'd improve", "How do you prioritize features?", "Describe your approach to user research", "How do you handle stakeholder conflicts?"]},
+                    {"title": "Practice Resources", "items": ["Exponent PM interview course", "Product Alliance mock interviews", "Lewis C. Lin's PM interview books"]}
+                  ]
+                },
+                "phdGuidance": {
+                  "intro": "Advanced education considerations for Product Management:",
+                  "sections": [
+                    {"title": "Is a PhD Worth It?", "content": "For most PM roles, a PhD is not necessary. An MBA or product certifications often provide better ROI."},
+                    {"title": "Better Alternatives", "items": ["Product School certifications", "Reforge programs", "General Assembly courses", "Part-time MBA programs"]}
+                  ]
+                },
+                "momFriendlyCompanies": {
+                  "intro": "Companies known for supporting working mothers in PM roles:",
+                  "sections": [
+                    {"title": "Top Companies", "items": [{"name": "Salesforce", "description": "Excellent parental leave, flexible schedules"}, {"name": "HubSpot", "description": "Remote-first, unlimited PTO"}, {"name": "Atlassian", "description": "Flexible work, great benefits"}, {"name": "Shopify", "description": "Digital by default, async culture"}]},
+                    {"title": "What to Look For", "items": ["Parental leave policies", "Flexible work arrangements", "Employee resource groups for parents"]}
+                  ]
+                }
+              }
+            },
+            "program_manager": {
+              "name": "Program Manager",
+              "sections": {
+                "overview": {"intro": "Program Management has grown with the rise of cross-functional initiatives and remote coordination.", "sections": [{"title": "What's Changed", "items": ["Virtual program management tools", "Agile at scale frameworks (SAFe, LeSS)", "Increased focus on change management"]}]},
+                "skillsRefresh": {"intro": "Key skills for returning Program Managers:", "sections": [{"title": "Tools", "items": ["Asana/Monday.com", "Confluence", "Miro for collaboration", "Microsoft Project Online"]}]},
+                "flexibleOptions": {"intro": "Flexible opportunities in Program Management:", "sections": [{"title": "Options", "items": ["Contract program management", "Part-time PMO roles", "Consulting engagements"]}]},
+                "resumeGap": {"intro": "Address career gaps by highlighting organizational and leadership skills developed during your break."},
+                "networking": {"intro": "Join PMI chapters and program management communities on LinkedIn."},
+                "interview": {"intro": "Prepare for scenario-based questions about managing complex programs and stakeholder alignment."},
+                "phdGuidance": {"intro": "PMP certification is more valuable than advanced degrees for program management roles."},
+                "momFriendlyCompanies": {"intro": "Look for companies with strong PMO cultures that value work-life balance."}
+              }
+            },
+            "business_analyst": {
+              "name": "Business Analyst",
+              "sections": {
+                "overview": {"intro": "Business Analysis now emphasizes data literacy and agile practices.", "sections": [{"title": "What's Changed", "items": ["More data-driven requirements", "Agile BA practices", "Digital transformation focus"]}]},
+                "skillsRefresh": {"intro": "Refresh these BA skills:", "sections": [{"title": "Key Areas", "items": ["SQL basics", "Data visualization", "User story writing", "Process mapping tools"]}]},
+                "flexibleOptions": {"intro": "BA roles often offer remote and contract options."},
+                "resumeGap": {"intro": "Emphasize analytical and communication skills."},
+                "networking": {"intro": "Join IIBA chapters and BA communities."},
+                "interview": {"intro": "Prepare case studies and requirements gathering examples."},
+                "phdGuidance": {"intro": "CBAP certification is more relevant than advanced degrees."},
+                "momFriendlyCompanies": {"intro": "Many consulting firms offer flexible BA positions."}
+              }
+            }
+          }
+        },
+        "software_engineering": {
+          "name": "Software Engineering",
+          "roles": {
+            "frontend_developer": {
+              "name": "Frontend Developer",
+              "sections": {
+                "overview": {"intro": "Frontend development has evolved rapidly with React, Vue, and modern tooling.", "sections": [{"title": "What's Changed", "items": ["React/Vue dominate the market", "TypeScript is now standard", "Component-based architecture", "Server-side rendering (Next.js, Nuxt)"]}]},
+                "skillsRefresh": {"intro": "Update your frontend skills:", "sections": [{"title": "Learn Now", "items": ["React with hooks", "TypeScript", "Tailwind CSS", "Next.js or Remix"]}]},
+                "flexibleOptions": {"intro": "Frontend roles are highly remote-friendly with abundant freelance opportunities."},
+                "resumeGap": {"intro": "Build a portfolio of side projects to demonstrate current skills."},
+                "networking": {"intro": "Join React/Vue communities, attend virtual meetups."},
+                "interview": {"intro": "Practice coding challenges on LeetCode, prepare for system design questions."},
+                "phdGuidance": {"intro": "No PhD needed. Bootcamps and self-study are effective paths back."},
+                "momFriendlyCompanies": {"intro": "Companies like Automattic, GitLab, and Zapier are fully remote and family-friendly."}
+              }
+            },
+            "backend_developer": {
+              "name": "Backend Developer",
+              "sections": {
+                "overview": {"intro": "Backend development now emphasizes cloud-native and microservices.", "sections": [{"title": "What's Changed", "items": ["Cloud-first architecture (AWS, GCP, Azure)", "Containerization (Docker, Kubernetes)", "API-first design", "Serverless computing"]}]},
+                "skillsRefresh": {"intro": "Key backend skills to refresh:", "sections": [{"title": "Focus Areas", "items": ["Cloud services (AWS or GCP)", "Docker and containers", "REST and GraphQL APIs", "Database design"]}]},
+                "flexibleOptions": {"intro": "Backend roles offer strong remote opportunities and contract work."},
+                "resumeGap": {"intro": "Contribute to open source or build side projects."},
+                "networking": {"intro": "Engage in language-specific communities (Python, Node.js, Go)."},
+                "interview": {"intro": "Prepare for system design and coding interviews."},
+                "phdGuidance": {"intro": "Practical experience matters more than advanced degrees."},
+                "momFriendlyCompanies": {"intro": "Stripe, Twilio, and remote-first companies offer great flexibility."}
+              }
+            },
+            "fullstack_developer": {
+              "name": "Full Stack Developer",
+              "sections": {
+                "overview": {"intro": "Full stack development combines frontend and backend with modern frameworks."},
+                "skillsRefresh": {"intro": "Master both frontend (React) and backend (Node.js) technologies."},
+                "flexibleOptions": {"intro": "Highly sought after for startups and remote positions."},
+                "resumeGap": {"intro": "Build full-stack side projects to showcase versatility."},
+                "networking": {"intro": "Join full-stack and startup communities."},
+                "interview": {"intro": "Expect both frontend and backend technical questions."},
+                "phdGuidance": {"intro": "Bootcamps and practical experience are the best paths."},
+                "momFriendlyCompanies": {"intro": "Startups often offer equity and flexibility for full-stack roles."}
+              }
+            },
+            "qa_engineer": {
+              "name": "QA Engineer",
+              "sections": {
+                "overview": {"intro": "QA has shifted towards automation and continuous testing."},
+                "skillsRefresh": {"intro": "Learn automation tools: Selenium, Cypress, Playwright."},
+                "flexibleOptions": {"intro": "QA roles offer remote and contract opportunities."},
+                "resumeGap": {"intro": "Get certified in ISTQB and automation tools."},
+                "networking": {"intro": "Join QA communities and testing conferences."},
+                "interview": {"intro": "Prepare for automation coding tests and test strategy questions."},
+                "phdGuidance": {"intro": "Certifications are more valuable than degrees."},
+                "momFriendlyCompanies": {"intro": "Many tech companies have remote QA teams."}
+              }
+            }
+          }
+        },
+        "design": {
+          "name": "Design",
+          "roles": {
+            "ux_designer": {
+              "name": "UX Designer",
+              "sections": {
+                "overview": {"intro": "UX Design now emphasizes research, accessibility, and design systems.", "sections": [{"title": "What's Changed", "items": ["Figma is the industry standard", "Design systems are essential", "Accessibility (WCAG) requirements", "User research integration"]}]},
+                "skillsRefresh": {"intro": "Key UX skills to refresh:", "sections": [{"title": "Learn Now", "items": ["Figma proficiency", "User research methods", "Accessibility standards", "Design system creation"]}]},
+                "flexibleOptions": {"intro": "UX offers excellent freelance and part-time opportunities."},
+                "resumeGap": {"intro": "Update your portfolio with recent case studies."},
+                "networking": {"intro": "Join UXPA, Ladies that UX, and local UX meetups."},
+                "interview": {"intro": "Prepare portfolio presentations and design challenges."},
+                "phdGuidance": {"intro": "Practical portfolio matters more than degrees."},
+                "momFriendlyCompanies": {"intro": "Design-focused companies like InVision and Figma offer flexibility."}
+              }
+            },
+            "ui_designer": {
+              "name": "UI Designer",
+              "sections": {
+                "overview": {"intro": "UI Design focuses on visual design and component systems."},
+                "skillsRefresh": {"intro": "Master Figma, design tokens, and motion design."},
+                "flexibleOptions": {"intro": "Strong freelance market for UI designers."},
+                "resumeGap": {"intro": "Build a polished portfolio with recent work."},
+                "networking": {"intro": "Join Dribbble, Behance, and design communities."},
+                "interview": {"intro": "Prepare visual design challenges and portfolio walkthroughs."},
+                "phdGuidance": {"intro": "Focus on portfolio over credentials."},
+                "momFriendlyCompanies": {"intro": "Creative agencies often offer flexible arrangements."}
+              }
+            },
+            "product_designer": {
+              "name": "Product Designer",
+              "sections": {
+                "overview": {"intro": "Product Design combines UX and UI with product thinking."},
+                "skillsRefresh": {"intro": "Strengthen both research and visual design skills."},
+                "flexibleOptions": {"intro": "High demand for product designers at all levels."},
+                "resumeGap": {"intro": "Show end-to-end project case studies."},
+                "networking": {"intro": "Join design and product communities."},
+                "interview": {"intro": "Expect whiteboard challenges and portfolio reviews."},
+                "phdGuidance": {"intro": "Experience trumps education in product design."},
+                "momFriendlyCompanies": {"intro": "Tech companies increasingly value product designers."}
+              }
+            }
+          }
+        },
+        "data": {
+          "name": "Data",
+          "roles": {
+            "data_analyst": {
+              "name": "Data Analyst",
+              "sections": {
+                "overview": {"intro": "Data Analysis now requires SQL, Python, and visualization tools.", "sections": [{"title": "What's Changed", "items": ["SQL is essential", "Python/R for analysis", "Tableau/Power BI/Looker", "dbt for data transformation"]}]},
+                "skillsRefresh": {"intro": "Key skills to refresh:", "sections": [{"title": "Learn Now", "items": ["Advanced SQL", "Python pandas", "Data visualization tools", "Statistical analysis"]}]},
+                "flexibleOptions": {"intro": "Many remote and part-time data analyst positions available."},
+                "resumeGap": {"intro": "Complete portfolio projects with real datasets."},
+                "networking": {"intro": "Join data communities and local analytics meetups."},
+                "interview": {"intro": "Prepare for SQL tests and case study presentations."},
+                "phdGuidance": {"intro": "Bootcamps and certifications are effective alternatives."},
+                "momFriendlyCompanies": {"intro": "Analytics teams often offer flexibility."}
+              }
+            },
+            "data_engineer": {
+              "name": "Data Engineer",
+              "sections": {
+                "overview": {"intro": "Data Engineering focuses on pipelines, warehousing, and infrastructure."},
+                "skillsRefresh": {"intro": "Learn Spark, Airflow, and cloud data services."},
+                "flexibleOptions": {"intro": "High demand with strong remote opportunities."},
+                "resumeGap": {"intro": "Build data pipeline projects."},
+                "networking": {"intro": "Join data engineering communities."},
+                "interview": {"intro": "Prepare for system design and coding interviews."},
+                "phdGuidance": {"intro": "Practical experience is most valuable."},
+                "momFriendlyCompanies": {"intro": "Data-driven companies value experienced engineers."}
+              }
+            },
+            "data_scientist": {
+              "name": "Data Scientist",
+              "sections": {
+                "overview": {"intro": "Data Science combines statistics, ML, and business acumen."},
+                "skillsRefresh": {"intro": "Refresh Python, ML libraries, and statistical methods."},
+                "flexibleOptions": {"intro": "Growing remote opportunities in data science."},
+                "resumeGap": {"intro": "Complete Kaggle competitions or research projects."},
+                "networking": {"intro": "Join data science communities and meetups."},
+                "interview": {"intro": "Prepare for ML concepts, coding, and case studies."},
+                "phdGuidance": {"intro": "PhD can help but isn't required for many roles."},
+                "momFriendlyCompanies": {"intro": "Research-focused companies often offer flexibility."}
+              }
+            }
+          }
+        },
+        "cloud_devops": {
+          "name": "Cloud and DevOps",
+          "roles": {
+            "cloud_engineer": {
+              "name": "Cloud Engineer",
+              "sections": {
+                "overview": {"intro": "Cloud Engineering is essential as companies migrate to AWS, GCP, Azure."},
+                "skillsRefresh": {"intro": "Get certified in AWS or GCP, learn Terraform."},
+                "flexibleOptions": {"intro": "Strong remote demand for cloud engineers."},
+                "resumeGap": {"intro": "Get cloud certifications during your break."},
+                "networking": {"intro": "Join cloud user groups and communities."},
+                "interview": {"intro": "Prepare for architecture and hands-on scenarios."},
+                "phdGuidance": {"intro": "Certifications matter more than degrees."},
+                "momFriendlyCompanies": {"intro": "Cloud consulting firms often offer flexibility."}
+              }
+            },
+            "devops_engineer": {
+              "name": "DevOps Engineer",
+              "sections": {
+                "overview": {"intro": "DevOps emphasizes CI/CD, automation, and infrastructure as code."},
+                "skillsRefresh": {"intro": "Learn Kubernetes, GitHub Actions, Terraform."},
+                "flexibleOptions": {"intro": "DevOps roles increasingly remote-friendly."},
+                "resumeGap": {"intro": "Build home lab projects and get certified."},
+                "networking": {"intro": "Join DevOps communities and SRE meetups."},
+                "interview": {"intro": "Prepare for system design and troubleshooting scenarios."},
+                "phdGuidance": {"intro": "Experience and certifications are key."},
+                "momFriendlyCompanies": {"intro": "Companies with strong DevOps culture often value flexibility."}
+              }
+            },
+            "sre": {
+              "name": "Site Reliability Engineer",
+              "sections": {
+                "overview": {"intro": "SRE combines software engineering with operations."},
+                "skillsRefresh": {"intro": "Learn observability, incident management, and automation."},
+                "flexibleOptions": {"intro": "SRE roles often support on-call flexibility."},
+                "resumeGap": {"intro": "Study SRE principles and build monitoring projects."},
+                "networking": {"intro": "Join SRE communities and conferences."},
+                "interview": {"intro": "Prepare for system design and incident scenarios."},
+                "phdGuidance": {"intro": "Practical experience is most valued."},
+                "momFriendlyCompanies": {"intro": "Companies with mature SRE practices offer better balance."}
+              }
+            }
+          }
+        },
+        "security": {
+          "name": "Security",
+          "roles": {
+            "security_analyst": {
+              "name": "Security Analyst",
+              "sections": {
+                "overview": {"intro": "Security is more critical than ever with increasing cyber threats."},
+                "skillsRefresh": {"intro": "Get Security+ or CISSP certified, learn cloud security."},
+                "flexibleOptions": {"intro": "Growing remote opportunities in security."},
+                "resumeGap": {"intro": "Complete security certifications during break."},
+                "networking": {"intro": "Join security communities and attend conferences."},
+                "interview": {"intro": "Prepare for scenario-based security questions."},
+                "phdGuidance": {"intro": "Certifications are more valuable than degrees."},
+                "momFriendlyCompanies": {"intro": "Security teams often offer flexibility."}
+              }
+            },
+            "appsec_engineer": {
+              "name": "Application Security Engineer",
+              "sections": {
+                "overview": {"intro": "AppSec focuses on secure coding and vulnerability management."},
+                "skillsRefresh": {"intro": "Learn OWASP, secure coding, and SAST/DAST tools."},
+                "flexibleOptions": {"intro": "AppSec consulting offers flexibility."},
+                "resumeGap": {"intro": "Study security fundamentals and get certified."},
+                "networking": {"intro": "Join OWASP chapters and security communities."},
+                "interview": {"intro": "Prepare for secure coding and threat modeling."},
+                "phdGuidance": {"intro": "Certifications and experience matter most."},
+                "momFriendlyCompanies": {"intro": "Security-focused companies value experienced professionals."}
+              }
+            }
+          }
+        },
+        "ai_ml": {
+          "name": "AI and ML",
+          "roles": {
+            "ml_engineer": {
+              "name": "ML Engineer",
+              "sections": {
+                "overview": {"intro": "ML Engineering bridges data science and software engineering."},
+                "skillsRefresh": {"intro": "Learn MLOps, TensorFlow/PyTorch, and model deployment."},
+                "flexibleOptions": {"intro": "High demand with growing remote options."},
+                "resumeGap": {"intro": "Build and deploy ML projects."},
+                "networking": {"intro": "Join ML communities and research groups."},
+                "interview": {"intro": "Prepare for ML concepts and coding challenges."},
+                "phdGuidance": {"intro": "PhD helpful but not required for many roles."},
+                "momFriendlyCompanies": {"intro": "AI research labs often offer flexibility."}
+              }
+            },
+            "prompt_engineer": {
+              "name": "Prompt Engineer",
+              "sections": {
+                "overview": {"intro": "Prompt Engineering is a new field focused on LLM optimization."},
+                "skillsRefresh": {"intro": "Learn prompt techniques, LLM APIs, and evaluation methods."},
+                "flexibleOptions": {"intro": "New field with many remote opportunities."},
+                "resumeGap": {"intro": "Build projects using ChatGPT and Claude APIs."},
+                "networking": {"intro": "Join AI communities and LLM user groups."},
+                "interview": {"intro": "Prepare prompt optimization examples."},
+                "phdGuidance": {"intro": "Practical experience is most valued in this new field."},
+                "momFriendlyCompanies": {"intro": "AI startups often offer flexibility."}
+              }
+            }
+          }
+        },
+        "documentation": {
+          "name": "Documentation and Enablement",
+          "roles": {
+            "technical_writer": {
+              "name": "Technical Writer",
+              "sections": {
+                "overview": {"intro": "Technical Writing is essential for developer experience.", "sections": [{"title": "What's Changed", "items": ["Docs-as-code approach", "API documentation focus", "Developer experience emphasis", "Markdown and static site generators"]}]},
+                "skillsRefresh": {"intro": "Key skills to refresh:", "sections": [{"title": "Learn Now", "items": ["Git and version control", "Markdown and MDX", "API documentation tools", "Static site generators"]}]},
+                "flexibleOptions": {"intro": "Excellent freelance and remote opportunities."},
+                "resumeGap": {"intro": "Build a writing portfolio with sample docs."},
+                "networking": {"intro": "Join Write the Docs and tech writing communities."},
+                "interview": {"intro": "Prepare writing samples and editing tests."},
+                "phdGuidance": {"intro": "Portfolio matters more than degrees."},
+                "momFriendlyCompanies": {"intro": "Developer tools companies value tech writers."}
+              }
+            },
+            "developer_advocate": {
+              "name": "Developer Advocate",
+              "sections": {
+                "overview": {"intro": "Developer Advocacy combines technical skills with community building."},
+                "skillsRefresh": {"intro": "Develop content creation and public speaking skills."},
+                "flexibleOptions": {"intro": "Often remote with flexible travel."},
+                "resumeGap": {"intro": "Build online presence through blogging and speaking."},
+                "networking": {"intro": "Engage actively in developer communities."},
+                "interview": {"intro": "Prepare presentations and content samples."},
+                "phdGuidance": {"intro": "Experience and community presence matter most."},
+                "momFriendlyCompanies": {"intro": "Developer-focused companies value advocates."}
+              }
+            },
+            "solutions_architect": {
+              "name": "Solutions Architect",
+              "sections": {
+                "overview": {"intro": "Solutions Architecture requires deep technical and business knowledge."},
+                "skillsRefresh": {"intro": "Get cloud certifications and learn modern architectures."},
+                "flexibleOptions": {"intro": "Pre-sales and consulting roles offer flexibility."},
+                "resumeGap": {"intro": "Get architecture certifications."},
+                "networking": {"intro": "Join architecture communities and vendor groups."},
+                "interview": {"intro": "Prepare for whiteboard architecture sessions."},
+                "phdGuidance": {"intro": "Certifications and experience are most valued."},
+                "momFriendlyCompanies": {"intro": "Consulting firms often offer flexible SA roles."}
+              }
+            }
+          }
+        },
+        "sales_engineering": {
+          "name": "Sales Engineering",
+          "roles": {
+            "sales_engineer": {
+              "name": "Sales Engineer",
+              "sections": {
+                "overview": {"intro": "Sales Engineering combines technical expertise with sales skills."},
+                "skillsRefresh": {"intro": "Refresh demo skills and learn current products."},
+                "flexibleOptions": {"intro": "Many SE roles are now remote-first."},
+                "resumeGap": {"intro": "Highlight technical and communication skills."},
+                "networking": {"intro": "Join PreSales Collective and SE communities."},
+                "interview": {"intro": "Prepare for demo presentations and technical discussions."},
+                "phdGuidance": {"intro": "Experience and product knowledge matter most."},
+                "momFriendlyCompanies": {"intro": "Tech companies with strong SE culture offer flexibility."}
+              }
+            },
+            "customer_success_engineer": {
+              "name": "Customer Success Engineer",
+              "sections": {
+                "overview": {"intro": "Customer Success Engineering focuses on technical customer relationships."},
+                "skillsRefresh": {"intro": "Learn customer success tools and technical troubleshooting."},
+                "flexibleOptions": {"intro": "Growing remote opportunities in CS engineering."},
+                "resumeGap": {"intro": "Emphasize customer-facing experience."},
+                "networking": {"intro": "Join customer success communities."},
+                "interview": {"intro": "Prepare for customer scenario questions."},
+                "phdGuidance": {"intro": "Experience is more valued than degrees."},
+                "momFriendlyCompanies": {"intro": "SaaS companies often have strong CS teams."}
+              }
+            }
+          }
+        },
+        "operations": {
+          "name": "Operations",
+          "roles": {
+            "it_support": {
+              "name": "IT Support Engineer",
+              "sections": {
+                "overview": {"intro": "IT Support has evolved with cloud and remote work technologies."},
+                "skillsRefresh": {"intro": "Learn cloud admin, remote support tools, and security basics."},
+                "flexibleOptions": {"intro": "Remote IT support roles are increasingly common."},
+                "resumeGap": {"intro": "Get relevant certifications (CompTIA, Microsoft)."},
+                "networking": {"intro": "Join IT professional communities."},
+                "interview": {"intro": "Prepare for troubleshooting scenarios."},
+                "phdGuidance": {"intro": "Certifications are more valuable than degrees."},
+                "momFriendlyCompanies": {"intro": "Many companies offer flexible IT support roles."}
+              }
+            },
+            "technical_project_manager": {
+              "name": "Technical Project Manager",
+              "sections": {
+                "overview": {"intro": "Technical Project Management requires both PM and technical skills."},
+                "skillsRefresh": {"intro": "Learn agile tools and technical fundamentals."},
+                "flexibleOptions": {"intro": "TPM roles often support remote work."},
+                "resumeGap": {"intro": "Get PMP or Scrum certifications."},
+                "networking": {"intro": "Join PMI and agile communities."},
+                "interview": {"intro": "Prepare for project scenario questions."},
+                "phdGuidance": {"intro": "PMP certification is most valuable."},
+                "momFriendlyCompanies": {"intro": "Companies with mature PM practices offer flexibility."}
+              }
+            }
+          }
+        }
+      }
+    },
+    "healthcare": {
+      "name": "Healthcare",
+      "icon": "medical",
+      "roles": {
+        "health_data_analyst": {
+          "name": "Health Data Analyst",
+          "sections": {
+            "overview": {"intro": "Health Data Analysis is crucial for improving patient outcomes.", "sections": [{"title": "What's Changed", "items": ["HIPAA compliance emphasis", "EHR data integration", "Population health analytics", "Healthcare AI applications"]}]},
+            "skillsRefresh": {"intro": "Key skills:", "sections": [{"title": "Focus Areas", "items": ["SQL and Python", "Healthcare data standards (HL7, FHIR)", "Statistical analysis", "Data visualization"]}]},
+            "flexibleOptions": {"intro": "Many remote healthcare analytics positions available."},
+            "resumeGap": {"intro": "Highlight healthcare domain knowledge."},
+            "networking": {"intro": "Join HIMSS and health informatics communities."},
+            "interview": {"intro": "Prepare for healthcare-specific analytics scenarios."},
+            "phdGuidance": {"intro": "MPH or health informatics certifications are valuable."},
+            "momFriendlyCompanies": {"intro": "Healthcare organizations often offer flexible schedules."}
+          }
+        },
+        "clinical_informatics": {
+          "name": "Clinical Informatics Analyst",
+          "sections": {
+            "overview": {"intro": "Clinical Informatics bridges clinical practice and technology."},
+            "skillsRefresh": {"intro": "Learn EHR systems, clinical workflows, and data standards."},
+            "flexibleOptions": {"intro": "Growing remote opportunities in health IT."},
+            "resumeGap": {"intro": "Emphasize clinical and technical background."},
+            "networking": {"intro": "Join AMIA and clinical informatics groups."},
+            "interview": {"intro": "Prepare for clinical workflow scenarios."},
+            "phdGuidance": {"intro": "Clinical informatics certifications are valuable."},
+            "momFriendlyCompanies": {"intro": "Health systems often offer flexibility."}
+          }
+        },
+        "compliance_analyst": {
+          "name": "Compliance Analyst",
+          "sections": {
+            "overview": {"intro": "Healthcare Compliance focuses on HIPAA and regulatory requirements."},
+            "skillsRefresh": {"intro": "Stay current on HIPAA, HITECH, and privacy regulations."},
+            "flexibleOptions": {"intro": "Compliance roles increasingly support remote work."},
+            "resumeGap": {"intro": "Get HIPAA and compliance certifications."},
+            "networking": {"intro": "Join HCCA and compliance communities."},
+            "interview": {"intro": "Prepare for regulatory scenario questions."},
+            "phdGuidance": {"intro": "Certifications (CHC, CHPC) are most valued."},
+            "momFriendlyCompanies": {"intro": "Healthcare organizations value experienced compliance professionals."}
+          }
+        }
+      }
+    },
+    "finance": {
+      "name": "Finance",
+      "icon": "finance",
+      "roles": {
+        "data_analyst": {
+          "name": "Data Analyst",
+          "sections": {
+            "overview": {"intro": "Financial Data Analysis requires strong quantitative skills.", "sections": [{"title": "What's Changed", "items": ["Python replacing Excel for analysis", "Real-time data processing", "ML in financial modeling", "Regulatory reporting automation"]}]},
+            "skillsRefresh": {"intro": "Key skills:", "sections": [{"title": "Focus Areas", "items": ["SQL and Python", "Financial modeling", "Regulatory knowledge", "Visualization tools"]}]},
+            "flexibleOptions": {"intro": "Many finance firms now offer hybrid and remote options."},
+            "resumeGap": {"intro": "Emphasize quantitative and analytical skills."},
+            "networking": {"intro": "Join CFA societies and fintech communities."},
+            "interview": {"intro": "Prepare for case studies and technical assessments."},
+            "phdGuidance": {"intro": "CFA or financial certifications are most valued."},
+            "momFriendlyCompanies": {"intro": "Fintech companies often offer more flexibility."}
+          }
+        },
+        "risk_analyst": {
+          "name": "Risk Analyst",
+          "sections": {
+            "overview": {"intro": "Risk Analysis is essential for financial institutions."},
+            "skillsRefresh": {"intro": "Learn risk modeling, regulatory frameworks, and Python."},
+            "flexibleOptions": {"intro": "Risk roles increasingly support remote work."},
+            "resumeGap": {"intro": "Get FRM or risk management certifications."},
+            "networking": {"intro": "Join GARP and risk management communities."},
+            "interview": {"intro": "Prepare for risk scenario modeling questions."},
+            "phdGuidance": {"intro": "FRM certification is highly valued."},
+            "momFriendlyCompanies": {"intro": "Banks with mature risk functions often offer flexibility."}
+          }
+        },
+        "quant_analyst": {
+          "name": "Quant Analyst",
+          "sections": {
+            "overview": {"intro": "Quantitative Analysis combines math, programming, and finance."},
+            "skillsRefresh": {"intro": "Refresh Python, statistics, and financial mathematics."},
+            "flexibleOptions": {"intro": "Some quant roles support remote work."},
+            "resumeGap": {"intro": "Complete quantitative projects during break."},
+            "networking": {"intro": "Join quantitative finance communities."},
+            "interview": {"intro": "Prepare for math and coding challenges."},
+            "phdGuidance": {"intro": "Advanced degrees (MS/PhD) are often valued."},
+            "momFriendlyCompanies": {"intro": "Hedge funds and asset managers vary in flexibility."}
+          }
+        }
+      }
+    }
+  },
+  "backgroundRecommendations": {
+    "coding": [
+      {"role": "Backend Developer", "domain": "Software Engineering", "domainKey": "software_engineering", "roleKey": "backend_developer", "description": "Build server-side logic, APIs, and databases", "starterProject": "Build a REST API with authentication"},
+      {"role": "Full Stack Developer", "domain": "Software Engineering", "domainKey": "software_engineering", "roleKey": "fullstack_developer", "description": "Work across frontend and backend systems", "starterProject": "Create a full-stack web app with React and Node.js"},
+      {"role": "DevOps Engineer", "domain": "Cloud and DevOps", "domainKey": "cloud_devops", "roleKey": "devops_engineer", "description": "Automate infrastructure and deployments", "starterProject": "Set up a CI/CD pipeline with GitHub Actions"},
+      {"role": "ML Engineer", "domain": "AI and ML", "domainKey": "ai_ml", "roleKey": "ml_engineer", "description": "Build and deploy machine learning models", "starterProject": "Deploy a ML model as an API"},
+      {"role": "Site Reliability Engineer", "domain": "Cloud and DevOps", "domainKey": "cloud_devops", "roleKey": "sre", "description": "Ensure system reliability and performance", "starterProject": "Build a monitoring dashboard"}
+    ],
+    "design": [
+      {"role": "UX Designer", "domain": "Design", "domainKey": "design", "roleKey": "ux_designer", "description": "Research and design user experiences", "starterProject": "Redesign an existing mobile app's onboarding flow"},
+      {"role": "Product Designer", "domain": "Design", "domainKey": "design", "roleKey": "product_designer", "description": "End-to-end product design from research to visual", "starterProject": "Design a complete feature from concept to prototype"},
+      {"role": "UI Designer", "domain": "Design", "domainKey": "design", "roleKey": "ui_designer", "description": "Create beautiful visual interfaces", "starterProject": "Create a design system with components"},
+      {"role": "Product Manager", "domain": "Product", "domainKey": "product", "roleKey": "product_manager", "description": "Lead product strategy and roadmap", "starterProject": "Write a PRD for a new feature"},
+      {"role": "Frontend Developer", "domain": "Software Engineering", "domainKey": "software_engineering", "roleKey": "frontend_developer", "description": "Build user interfaces with code", "starterProject": "Build an interactive dashboard with React"}
+    ],
+    "data": [
+      {"role": "Data Analyst", "domain": "Data", "domainKey": "data", "roleKey": "data_analyst", "description": "Analyze data to drive business decisions", "starterProject": "Build an interactive dashboard with real data"},
+      {"role": "Data Scientist", "domain": "Data", "domainKey": "data", "roleKey": "data_scientist", "description": "Apply ML and statistics to solve problems", "starterProject": "Complete a Kaggle competition"},
+      {"role": "Data Engineer", "domain": "Data", "domainKey": "data", "roleKey": "data_engineer", "description": "Build data pipelines and infrastructure", "starterProject": "Create an ETL pipeline with Airflow"},
+      {"role": "Business Analyst", "domain": "Product", "domainKey": "product", "roleKey": "business_analyst", "description": "Bridge business and technical requirements", "starterProject": "Create a requirements document with data analysis"},
+      {"role": "ML Engineer", "domain": "AI and ML", "domainKey": "ai_ml", "roleKey": "ml_engineer", "description": "Productionize machine learning models", "starterProject": "Deploy a prediction model as a service"}
+    ],
+    "writing": [
+      {"role": "Technical Writer", "domain": "Documentation and Enablement", "domainKey": "documentation", "roleKey": "technical_writer", "description": "Create clear technical documentation", "starterProject": "Document an open-source project's API"},
+      {"role": "Developer Advocate", "domain": "Documentation and Enablement", "domainKey": "documentation", "roleKey": "developer_advocate", "description": "Create content and build developer community", "starterProject": "Write a technical tutorial and present it"},
+      {"role": "Product Manager", "domain": "Product", "domainKey": "product", "roleKey": "product_manager", "description": "Define product strategy and requirements", "starterProject": "Write user stories for a feature"},
+      {"role": "UX Designer", "domain": "Design", "domainKey": "design", "roleKey": "ux_designer", "description": "Design experiences through research and content", "starterProject": "Create a UX case study with written analysis"},
+      {"role": "Program Manager", "domain": "Product", "domainKey": "product", "roleKey": "program_manager", "description": "Coordinate complex initiatives", "starterProject": "Create a program communication plan"}
+    ]
+  }
+}
